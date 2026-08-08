@@ -3,11 +3,28 @@ import { useState } from 'react';
 import cakeToppersImage from '../images/cake-toppers.jpg';
 import edibleDecorationsImage from '../images/edible-decorations.jpg';
 import pipingToolsImage from '../images/piping-tools.jpg';
+import aboutCake1 from '../images/about-cake-1.png';
+import aboutCake2 from '../images/about-cake-2.png';
+import aboutCake3 from '../images/about-cake-3.png';
+import aboutCake4 from '../images/about-cake-4.jpg';
+import aboutCake5 from '../images/about-cake-5.jpg';
+import aboutCake6 from '../images/about-cake-6.jpg';
+import aboutCake7 from '../images/about-cake-7.jpg';
 
 const galleryItems = [
   { title: 'Cake Toppers & Decorations', image: cakeToppersImage },
   { title: 'Piping Tools & Supplies', image: pipingToolsImage },
   { title: 'Fondant & Edible Decorations', image: edibleDecorationsImage },
+];
+
+const aboutImages = [
+  { src: aboutCake1, alt: 'Paw Patrol birthday cake' },
+  { src: aboutCake2, alt: 'Collection of celebration cakes' },
+  { src: aboutCake3, alt: 'Farewell celebration cake' },
+  { src: aboutCake4, alt: 'Birthday cakes and decorated cupcakes' },
+  { src: aboutCake5, alt: 'Colourful custom birthday cakes' },
+  { src: aboutCake6, alt: 'Assorted custom celebration cakes' },
+  { src: aboutCake7, alt: 'Collection of elegant birthday cakes' },
 ];
 
 const testimonials = [
@@ -118,15 +135,11 @@ function App() {
                 </p>
               </div>
               <div className="about-images">
-                <div className="image-item small">
-                  <img src="https://images.unsplash.com/photo-1622576890453-8e50b6f7d5b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGJpcnRoZGF5JTIwY2FrZXxlbnwxfHx8fDE3Njc5ODQwNjN8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Birthday cake" />
-                </div>
-                <div className="image-item small">
-                  <img src="https://images.unsplash.com/photo-1555526148-0fa555bb2e78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjdXBjYWtlcyUyMGNvbG9yZnVsfGVufDF8fHx8MTc2NzkxNjcwOHww&ixlib=rb-4.1.0&q=80&w=1080" alt="Colorful cupcakes" />
-                </div>
-                <div className="image-item large">
-                  <img src="https://images.unsplash.com/photo-1584158531319-96912adae663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWRkaW5nJTIwY2FrZSUyMGVsZWdhbnR8ZW58MXx8fHwxNzY3OTE2NzA3fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Wedding cake" />
-                </div>
+                {aboutImages.map((image) => (
+                  <figure className="about-image-item" key={image.src}>
+                    <img src={image.src} alt={image.alt} />
+                  </figure>
+                ))}
               </div>
             </div>
           </div>
@@ -200,7 +213,7 @@ function App() {
               <div className="opening-hours">
                 <h4>Opening Hours</h4>
                 <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
-                <p>Saturday: 10:00 AM - 6:00 PM</p>
+                <p>Saturday: 8:30 AM - 6:00 PM</p>
                 <p>Sunday: Closed</p>
               </div>
             </div>
