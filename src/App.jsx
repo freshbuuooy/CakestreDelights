@@ -1,5 +1,6 @@
 import { Cake, Facebook, Instagram, Mail, MapPin, Menu, Phone, Star, Twitter, X } from 'lucide-react';
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import cakeToppersImage from '../images/cake-toppers.jpg';
 import edibleDecorationsImage from '../images/edible-decorations.jpg';
 import pipingToolsImage from '../images/piping-tools.jpg';
@@ -268,6 +269,7 @@ function App() {
           </div>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
